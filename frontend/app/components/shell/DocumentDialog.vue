@@ -16,7 +16,12 @@
         :title="title"
       />
       <template #actions>
+        <ShellGuideLinks
+          v-if="kind === 'guide'"
+          :language="language"
+        />
         <v-btn
+          v-else
           variant="text"
           prepend-icon="mdi-open-in-new"
           @click="visit(documentURL(kind, language))"

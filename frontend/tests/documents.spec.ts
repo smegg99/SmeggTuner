@@ -1,5 +1,10 @@
 // frontend/tests/documents.spec.ts
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
+import { mount } from '@vue/test-utils'
+import { defineComponent, h, nextTick, ref } from 'vue'
+import DocumentArticle from '~/components/shell/DocumentArticle.vue'
+import GuideLinks from '~/components/shell/GuideLinks.vue'
+import { useDocument } from '~/composables/useDocument'
 import { LOCALE_CODES } from '../app/types/locale'
 import { documentImages, documentSource, documentURL, renderDocument } from '../app/utils/documents'
 
@@ -62,5 +67,41 @@ it.each(LOCALE_CODES)('bundles all six localized guide screenshots for %s', (loc
   }
   for (const link of article.querySelectorAll<HTMLAnchorElement>('a[href^="#"]:not([data-document-locale])')) {
     expect(article.querySelector(`[id="${decodeURIComponent(link.hash.slice(1))}"]`)).not.toBeNull()
+  }
+})
+
+it('updates the open guide and its buttons when the app language changes', async () => {
+  const locale = ref(LOCALE_CODES[0])
+  vi.stubGlobal('useI18n', () => ({ locale, t: (key: string) => key }))
+  const wrapper = mount(defineComponent({
+    setup() {
+      const { language } = useDocument('guide')
+      return () => h('div', [
+        h(DocumentArticle, { kind: 'guide', title: 'Guide', language: language.value }),
+        h(GuideLinks, { language: language.value }),
+      ])
+    },
+  }), { global: { stubs: {
+    VBtn: { template: '<a><slot /></a>' },
+    VDialog: true,
+    UiDialogCard: true,
+  } } })
+  try {
+    for (const code of LOCALE_CODES) {
+      locale.value = code
+      await nextTick()
+      const article = wrapper.get('article')
+      expect(article.attributes('lang')).toBe(code)
+      expect(article.findAll('img').map(img => img.attributes('src'))).toEqual(
+        Array.from(documentSource('guide', code).matchAll(/!\[[^\]]*\]\(([^)]+)\)/g), match => documentImages[match[1]!]),
+      )
+      expect(wrapper.get('.guide-links').findAll('a').map(link => link.attributes('href'))).toEqual([
+        documentURL('guide', code), `https://github.com/smegg99/SmeggTuner/blob/main/docs/usage/${code}.md`,
+      ])
+    }
+  }
+  finally {
+    wrapper.unmount()
+    vi.unstubAllGlobals()
   }
 })
