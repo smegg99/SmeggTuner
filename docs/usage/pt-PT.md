@@ -1,8 +1,18 @@
-# SmeggTuner · Guia de utilização
+# SmeggTuner: Guia de utilização
 
-SmeggTuner 1.4.9 · [Guia de utilização · smeggtuner.com](https://smeggtuner.com/pt-PT/docs/)
+SmeggTuner 1.4.9
 
-[Primeiro uso](#primeiro-uso) · [A tela de sintonia](#a-tela-de-sintonia) · [Cada botão da barra de ferramentas](#cada-botão-da-barra-de-ferramentas) · [Definições](#definições) · [Gerador de sinal](#gerador-de-sinal) · [Gravações WAV](#gravações-wav) · [Calibração da placa de som](#calibração-da-placa-de-som) · [Teclado e pequenas janelas](#teclado-e-pequenas-janelas) · [Se nada aparecer](#se-nada-aparecer)
+[Guia de utilização (smeggtuner.com)](https://smeggtuner.com/pt-PT/docs/)
+
+1. [Primeiro uso](#primeiro-uso)
+2. [A tela de sintonia](#a-tela-de-sintonia)
+3. [Cada botão da barra de ferramentas](#cada-botão-da-barra-de-ferramentas)
+4. [Definições](#definições)
+5. [Gerador de sinal](#gerador-de-sinal)
+6. [Gravações WAV](#gravações-wav)
+7. [Calibração da placa de som](#calibração-da-placa-de-som)
+8. [Teclado e pequenas janelas](#teclado-e-pequenas-janelas)
+9. [Se nada aparecer](#se-nada-aparecer)
 
 Passe o rato sobre um botão e aguarde um momento para ver o que faz. Não é necessário clicar. Clique numa imagem para ampliá-la. Um botão colorido é selecionado; um botão pálido não está disponível no modo atual.
 

@@ -1,8 +1,18 @@
-# SmeggTuner · Bedienungsanleitung
+# SmeggTuner: Bedienungsanleitung
 
-SmeggTuner 1.4.9 · [Bedienungsanleitung · smeggtuner.com](https://smeggtuner.com/de/docs/)
+SmeggTuner 1.4.9
 
-[Erster Gebrauch](#erster-gebrauch) · [Der Tuning-Bildschirm](#der-tuning-bildschirm) · [Jede Schaltfläche in der Symbolleiste](#jede-schaltfläche-in-der-symbolleiste) · [Einstellungen](#einstellungen) · [Signalgenerator](#signalgenerator) · [WAV-Aufnahmen](#wav-aufnahmen) · [Soundkartenkalibrierung](#soundkartenkalibrierung) · [Tastatur und kleine Fenster](#tastatur-und-kleine-fenster) · [Wenn nichts erscheint](#wenn-nichts-erscheint)
+[Bedienungsanleitung (smeggtuner.com)](https://smeggtuner.com/de/docs/)
+
+1. [Erster Gebrauch](#erster-gebrauch)
+2. [Der Tuning-Bildschirm](#der-tuning-bildschirm)
+3. [Jede Schaltfläche in der Symbolleiste](#jede-schaltfläche-in-der-symbolleiste)
+4. [Einstellungen](#einstellungen)
+5. [Signalgenerator](#signalgenerator)
+6. [WAV-Aufnahmen](#wav-aufnahmen)
+7. [Soundkartenkalibrierung](#soundkartenkalibrierung)
+8. [Tastatur und kleine Fenster](#tastatur-und-kleine-fenster)
+9. [Wenn nichts erscheint](#wenn-nichts-erscheint)
 
 Bewegen Sie den Mauszeiger über eine Schaltfläche und warten Sie einen Moment, um zu sehen, was sie bewirkt. Kein Klick erforderlich. Klicken Sie auf ein Bild, um es zu vergrößern. Eine farbige Schaltfläche ist ausgewählt; Eine blasse Schaltfläche ist im aktuellen Modus nicht verfügbar.
 

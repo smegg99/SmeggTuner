@@ -1,8 +1,18 @@
-# SmeggTuner · Guida all’uso
+# SmeggTuner: Guida all’uso
 
-SmeggTuner 1.4.9 · [Guida all’uso · smeggtuner.com](https://smeggtuner.com/it/docs/)
+SmeggTuner 1.4.9
 
-[Primo utilizzo](#primo-utilizzo) · [La schermata di sintonizzazione](#la-schermata-di-sintonizzazione) · [Ogni pulsante della barra degli strumenti](#ogni-pulsante-della-barra-degli-strumenti) · [Impostazioni](#impostazioni) · [Generatore di segnale](#generatore-di-segnale) · [Registrazioni WAV](#registrazioni-wav) · [Calibrazione della scheda audio](#calibrazione-della-scheda-audio) · [Tastiera e piccole finestre](#tastiera-e-piccole-finestre) · [Se non appare nulla](#se-non-appare-nulla)
+[Guida all’uso (smeggtuner.com)](https://smeggtuner.com/it/docs/)
+
+1. [Primo utilizzo](#primo-utilizzo)
+2. [La schermata di sintonizzazione](#la-schermata-di-sintonizzazione)
+3. [Ogni pulsante della barra degli strumenti](#ogni-pulsante-della-barra-degli-strumenti)
+4. [Impostazioni](#impostazioni)
+5. [Generatore di segnale](#generatore-di-segnale)
+6. [Registrazioni WAV](#registrazioni-wav)
+7. [Calibrazione della scheda audio](#calibrazione-della-scheda-audio)
+8. [Tastiera e piccole finestre](#tastiera-e-piccole-finestre)
+9. [Se non appare nulla](#se-non-appare-nulla)
 
 Passa il mouse sopra un pulsante e attendi un momento per vedere cosa fa. Nessun clic necessario. Fare clic su un'immagine per ingrandirla. È selezionato un pulsante colorato; un pulsante pallido non è disponibile nella modalità corrente.
 

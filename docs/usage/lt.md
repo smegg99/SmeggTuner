@@ -1,8 +1,18 @@
-# SmeggTuner · Naudotojo vadovas
+# SmeggTuner: Naudotojo vadovas
 
-SmeggTuner 1.4.9 · [Naudotojo vadovas · smeggtuner.com](https://smeggtuner.com/lt/docs/)
+SmeggTuner 1.4.9
 
-[Pirmas naudojimas](#pirmas-naudojimas) · [Derinimo ekranas](#derinimo-ekranas) · [Kiekvienas įrankių juostos mygtukas](#kiekvienas-įrankių-juostos-mygtukas) · [Nustatymai](#nustatymai) · [Signalų generatorius](#signalų-generatorius) · [WAV įrašai](#wav-įrašai) · [Garso plokštės kalibravimas](#garso-plokštės-kalibravimas) · [Klaviatūra ir maži langai](#klaviatūra-ir-maži-langai) · [Jei nieko nepasirodo](#jei-nieko-nepasirodo)
+[Naudotojo vadovas (smeggtuner.com)](https://smeggtuner.com/lt/docs/)
+
+1. [Pirmas naudojimas](#pirmas-naudojimas)
+2. [Derinimo ekranas](#derinimo-ekranas)
+3. [Kiekvienas įrankių juostos mygtukas](#kiekvienas-įrankių-juostos-mygtukas)
+4. [Nustatymai](#nustatymai)
+5. [Signalų generatorius](#signalų-generatorius)
+6. [WAV įrašai](#wav-įrašai)
+7. [Garso plokštės kalibravimas](#garso-plokštės-kalibravimas)
+8. [Klaviatūra ir maži langai](#klaviatūra-ir-maži-langai)
+9. [Jei nieko nepasirodo](#jei-nieko-nepasirodo)
 
 Užveskite pelės žymeklį virš mygtuko ir palaukite, kol pamatysite, ką jis daro. Nereikia spustelėti. Spustelėkite paveikslėlį, kad jį padidintumėte. Pasirinktas spalvotas mygtukas; blyškus mygtukas dabartiniu režimu nepasiekiamas.
 

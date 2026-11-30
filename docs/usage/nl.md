@@ -1,8 +1,18 @@
-# SmeggTuner · Gebruikershandleiding
+# SmeggTuner: Gebruikershandleiding
 
-SmeggTuner 1.4.9 · [Gebruikershandleiding · smeggtuner.com](https://smeggtuner.com/nl/docs/)
+SmeggTuner 1.4.9
 
-[Eerste gebruik](#eerste-gebruik) · [Het afstemmingsscherm](#het-afstemmingsscherm) · [Elke werkbalkknop](#elke-werkbalkknop) · [Instellingen](#instellingen) · [Signaalgenerator](#signaalgenerator) · [WAV-opnamen](#wav-opnamen) · [Kalibratie van de geluidskaart](#kalibratie-van-de-geluidskaart) · [Toetsenbord en kleine vensters](#toetsenbord-en-kleine-vensters) · [Als er niets verschijnt](#als-er-niets-verschijnt)
+[Gebruikershandleiding (smeggtuner.com)](https://smeggtuner.com/nl/docs/)
+
+1. [Eerste gebruik](#eerste-gebruik)
+2. [Het afstemmingsscherm](#het-afstemmingsscherm)
+3. [Elke werkbalkknop](#elke-werkbalkknop)
+4. [Instellingen](#instellingen)
+5. [Signaalgenerator](#signaalgenerator)
+6. [WAV-opnamen](#wav-opnamen)
+7. [Kalibratie van de geluidskaart](#kalibratie-van-de-geluidskaart)
+8. [Toetsenbord en kleine vensters](#toetsenbord-en-kleine-vensters)
+9. [Als er niets verschijnt](#als-er-niets-verschijnt)
 
 Beweeg de muis over een knop en wacht even om te zien wat deze doet. Geen klik nodig. Klik op een foto om deze te vergroten. Er is een gekleurde knop geselecteerd; een bleke knop is niet beschikbaar in de huidige modus.
 

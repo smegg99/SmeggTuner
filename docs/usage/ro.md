@@ -1,8 +1,18 @@
-# SmeggTuner · Ghid de utilizare
+# SmeggTuner: Ghid de utilizare
 
-SmeggTuner 1.4.9 · [Ghid de utilizare · smeggtuner.com](https://smeggtuner.com/ro/docs/)
+SmeggTuner 1.4.9
 
-[Prima utilizare](#prima-utilizare) · [Ecranul de reglare](#ecranul-de-reglare) · [Fiecare buton din bara de instrumente](#fiecare-buton-din-bara-de-instrumente) · [Setări](#setări) · [Generator de semnal](#generator-de-semnal) · [Înregistrări WAV](#înregistrări-wav) · [Calibrarea plăcii de sunet](#calibrarea-plăcii-de-sunet) · [Tastatură și ferestre mici](#tastatură-și-ferestre-mici) · [Dacă nu apare nimic](#dacă-nu-apare-nimic)
+[Ghid de utilizare (smeggtuner.com)](https://smeggtuner.com/ro/docs/)
+
+1. [Prima utilizare](#prima-utilizare)
+2. [Ecranul de reglare](#ecranul-de-reglare)
+3. [Fiecare buton din bara de instrumente](#fiecare-buton-din-bara-de-instrumente)
+4. [Setări](#setări)
+5. [Generator de semnal](#generator-de-semnal)
+6. [Înregistrări WAV](#înregistrări-wav)
+7. [Calibrarea plăcii de sunet](#calibrarea-plăcii-de-sunet)
+8. [Tastatură și ferestre mici](#tastatură-și-ferestre-mici)
+9. [Dacă nu apare nimic](#dacă-nu-apare-nimic)
 
 Treceți cu mouse-ul peste un buton și așteptați un moment pentru a vedea ce face. Nu este nevoie de clic. Faceți clic pe o imagine pentru a o mări. Este selectat un buton colorat; un buton pal nu este disponibil în modul curent.
 

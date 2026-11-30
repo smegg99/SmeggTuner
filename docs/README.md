@@ -8,7 +8,8 @@
 
 # SmeggTuner
 
-[Illustrated SmeggTuner user guide](https://smeggtuner.com/docs/) · [All 27 languages on GitHub](usage/README.md)
+1. [Illustrated SmeggTuner user guide](https://smeggtuner.com/docs/)
+2. [All 27 languages on GitHub](usage/README.md)
 
 An accordion tuner. It measures every reed of a note on its own, up to three at once, and the beat
 between them, from a microphone or a WAV recording. It works the way Dirk's professional Accordion

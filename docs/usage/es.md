@@ -1,8 +1,18 @@
-# SmeggTuner · Guía de uso
+# SmeggTuner: Guía de uso
 
-SmeggTuner 1.4.9 · [Guía de uso · smeggtuner.com](https://smeggtuner.com/es/docs/)
+SmeggTuner 1.4.9
 
-[primer uso](#primer-uso) · [La pantalla de sintonización](#la-pantalla-de-sintonización) · [Cada botón de la barra de herramientas](#cada-botón-de-la-barra-de-herramientas) · [Ajustes](#ajustes) · [Generador de señal](#generador-de-señal) · [Grabaciones WAV](#grabaciones-wav) · [Calibración de la tarjeta de sonido](#calibración-de-la-tarjeta-de-sonido) · [Teclado y ventanas pequeñas.](#teclado-y-ventanas-pequeñas) · [Si no aparece nada](#si-no-aparece-nada)
+[Guía de uso (smeggtuner.com)](https://smeggtuner.com/es/docs/)
+
+1. [primer uso](#primer-uso)
+2. [La pantalla de sintonización](#la-pantalla-de-sintonización)
+3. [Cada botón de la barra de herramientas](#cada-botón-de-la-barra-de-herramientas)
+4. [Ajustes](#ajustes)
+5. [Generador de señal](#generador-de-señal)
+6. [Grabaciones WAV](#grabaciones-wav)
+7. [Calibración de la tarjeta de sonido](#calibración-de-la-tarjeta-de-sonido)
+8. [Teclado y ventanas pequeñas.](#teclado-y-ventanas-pequeñas)
+9. [Si no aparece nada](#si-no-aparece-nada)
 
 Pase el cursor sobre un botón y espere un momento para ver qué hace. No es necesario hacer clic. Haga clic en una imagen para ampliarla. Se selecciona un botón de color; un botón pálido no está disponible en el modo actual.
 

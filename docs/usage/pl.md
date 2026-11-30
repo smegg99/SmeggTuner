@@ -1,8 +1,18 @@
 # SmeggTuner: jak używać
 
-[English](en.md) | Polski - SmeggTuner 1.4.9 · [Poradnik użytkownika · smeggtuner.com](https://smeggtuner.com/pl/docs/)
+SmeggTuner 1.4.9
 
-[Pierwsze użycie](#pierwsze-użycie) | [Ekran](#ekran-strojenia) | [Przyciski](#wszystkie-przyciski-paska) | [Ustawienia](#ustawienia) | [Dźwięk wzorcowy](#generator-sygnału) | [Pliki WAV](#nagrania-wav) | [Kalibracja](#kalibracja-karty-dźwiękowej)
+Polski ([English](en.md))
+
+[Poradnik użytkownika (smeggtuner.com)](https://smeggtuner.com/pl/docs/)
+
+1. [Pierwsze użycie](#pierwsze-użycie)
+2. [Ekran](#ekran-strojenia)
+3. [Przyciski](#wszystkie-przyciski-paska)
+4. [Ustawienia](#ustawienia)
+5. [Dźwięk wzorcowy](#generator-sygnału)
+6. [Pliki WAV](#nagrania-wav)
+7. [Kalibracja](#kalibracja-karty-dźwiękowej)
 
 **Najedź myszką na przycisk i chwilę poczekaj. Podpowiedź wyjaśni, do czego służy. Nie trzeba klikać. Kliknij obrazek, aby go powiększyć.** Kolorowy przycisk jest wybrany; wyszarzony jest niedostępny w obecnym trybie.
 

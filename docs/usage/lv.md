@@ -1,8 +1,18 @@
-# SmeggTuner · Lietotāja rokasgrāmata
+# SmeggTuner: Lietotāja rokasgrāmata
 
-SmeggTuner 1.4.9 · [Lietotāja rokasgrāmata · smeggtuner.com](https://smeggtuner.com/lv/docs/)
+SmeggTuner 1.4.9
 
-[Pirmā lietošana](#pirmā-lietošana) · [Noregulēšanas ekrāns](#noregulēšanas-ekrāns) · [Katra rīkjoslas poga](#katra-rīkjoslas-poga) · [Iestatījumi](#iestatījumi) · [Signālu ģenerators](#signālu-ģenerators) · [WAV ieraksti](#wav-ieraksti) · [Skaņas kartes kalibrēšana](#skaņas-kartes-kalibrēšana) · [Tastatūra un mazi logi](#tastatūra-un-mazi-logi) · [Ja nekas neparādās](#ja-nekas-neparādās)
+[Lietotāja rokasgrāmata (smeggtuner.com)](https://smeggtuner.com/lv/docs/)
+
+1. [Pirmā lietošana](#pirmā-lietošana)
+2. [Noregulēšanas ekrāns](#noregulēšanas-ekrāns)
+3. [Katra rīkjoslas poga](#katra-rīkjoslas-poga)
+4. [Iestatījumi](#iestatījumi)
+5. [Signālu ģenerators](#signālu-ģenerators)
+6. [WAV ieraksti](#wav-ieraksti)
+7. [Skaņas kartes kalibrēšana](#skaņas-kartes-kalibrēšana)
+8. [Tastatūra un mazi logi](#tastatūra-un-mazi-logi)
+9. [Ja nekas neparādās](#ja-nekas-neparādās)
 
 Virziet kursoru virs pogas un uzgaidiet brīdi, lai redzētu, ko tā dara. Nav nepieciešams klikšķis. Noklikšķiniet uz attēla, lai to palielinātu. Ir atlasīta krāsaina poga; pašreizējā režīmā bāla poga nav pieejama.
 

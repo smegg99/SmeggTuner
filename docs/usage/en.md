@@ -1,8 +1,18 @@
 # SmeggTuner: how to use it
 
-English | [Polski](pl.md) - SmeggTuner 1.4.9 · [User guide · smeggtuner.com](https://smeggtuner.com/docs/)
+SmeggTuner 1.4.9
 
-[First use](#first-use) | [Screen](#the-tuning-screen) | [Buttons](#every-toolbar-button) | [Settings](#settings) | [Reference sound](#signal-generator) | [WAV files](#wav-recordings) | [Calibration](#sound-card-calibration)
+English ([Polski](pl.md))
+
+[User guide (smeggtuner.com)](https://smeggtuner.com/docs/)
+
+1. [First use](#first-use)
+2. [Screen](#the-tuning-screen)
+3. [Buttons](#every-toolbar-button)
+4. [Settings](#settings)
+5. [Reference sound](#signal-generator)
+6. [WAV files](#wav-recordings)
+7. [Calibration](#sound-card-calibration)
 
 **Hover over a button and wait a moment to see what it does. No click needed. Click a picture to enlarge it.** A coloured button is selected; a pale button is unavailable in the current mode.
 

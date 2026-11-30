@@ -1,8 +1,18 @@
-# SmeggTuner · Používateľská príručka
+# SmeggTuner: Používateľská príručka
 
-SmeggTuner 1.4.9 · [Používateľská príručka · smeggtuner.com](https://smeggtuner.com/sk/docs/)
+SmeggTuner 1.4.9
 
-[Prvé použitie](#prvé-použitie) · [Ladiaca obrazovka](#ladiaca-obrazovka) · [Každé tlačidlo na paneli s nástrojmi](#každé-tlačidlo-na-paneli-s-nástrojmi) · [Nastavenia](#nastavenia) · [Generátor signálu](#generátor-signálu) · [WAV nahrávky](#wav-nahrávky) · [Kalibrácia zvukovej karty](#kalibrácia-zvukovej-karty) · [Klávesnica a malé okná](#klávesnica-a-malé-okná) · [Ak sa nič nezobrazí](#ak-sa-nič-nezobrazí)
+[Používateľská príručka (smeggtuner.com)](https://smeggtuner.com/sk/docs/)
+
+1. [Prvé použitie](#prvé-použitie)
+2. [Ladiaca obrazovka](#ladiaca-obrazovka)
+3. [Každé tlačidlo na paneli s nástrojmi](#každé-tlačidlo-na-paneli-s-nástrojmi)
+4. [Nastavenia](#nastavenia)
+5. [Generátor signálu](#generátor-signálu)
+6. [WAV nahrávky](#wav-nahrávky)
+7. [Kalibrácia zvukovej karty](#kalibrácia-zvukovej-karty)
+8. [Klávesnica a malé okná](#klávesnica-a-malé-okná)
+9. [Ak sa nič nezobrazí](#ak-sa-nič-nezobrazí)
 
 Umiestnite kurzor myši na tlačidlo a chvíľu počkajte, kým uvidíte, čo robí. Nie je potrebné žiadne kliknutie. Kliknutím na obrázok ho zväčšíte. Vyberie sa farebné tlačidlo; bledé tlačidlo nie je v aktuálnom režime dostupné.
 

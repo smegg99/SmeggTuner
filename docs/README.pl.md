@@ -8,7 +8,8 @@
 
 # SmeggTuner
 
-[Ilustrowany poradnik użytkownika SmeggTunera](https://smeggtuner.com/pl/docs/) · [Wszystkie 27 wersji językowych na GitHubie](usage/README.md)
+1. [Ilustrowany poradnik użytkownika SmeggTunera](https://smeggtuner.com/pl/docs/)
+2. [Wszystkie 27 wersji językowych na GitHubie](usage/README.md)
 
 Tuner do strojenia akordeonów. Mierzy osobno każdy stroik nuty, do trzech naraz, razem z dudnieniem
 między nimi. Słucha mikrofonu albo czyta nagranie WAV. Działa tak jak profesjonalny Accordion Tuner

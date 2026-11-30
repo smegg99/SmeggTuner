@@ -1,8 +1,18 @@
-# SmeggTuner · Brukerveiledning
+# SmeggTuner: Brukerveiledning
 
-SmeggTuner 1.4.9 · [Brukerveiledning · smeggtuner.com](https://smeggtuner.com/nb/docs/)
+SmeggTuner 1.4.9
 
-[Første bruk](#første-bruk) · [Tuning-skjermen](#tuning-skjermen) · [Hver verktøylinjeknapp](#hver-verktøylinjeknapp) · [Innstillinger](#innstillinger) · [Signalgenerator](#signalgenerator) · [WAV-opptak](#wav-opptak) · [Kalibrering av lydkort](#kalibrering-av-lydkort) · [Tastatur og små vinduer](#tastatur-og-små-vinduer) · [Hvis ingenting vises](#hvis-ingenting-vises)
+[Brukerveiledning (smeggtuner.com)](https://smeggtuner.com/nb/docs/)
+
+1. [Første bruk](#første-bruk)
+2. [Tuning-skjermen](#tuning-skjermen)
+3. [Hver verktøylinjeknapp](#hver-verktøylinjeknapp)
+4. [Innstillinger](#innstillinger)
+5. [Signalgenerator](#signalgenerator)
+6. [WAV-opptak](#wav-opptak)
+7. [Kalibrering av lydkort](#kalibrering-av-lydkort)
+8. [Tastatur og små vinduer](#tastatur-og-små-vinduer)
+9. [Hvis ingenting vises](#hvis-ingenting-vises)
 
 Hold musepekeren over en knapp og vent et øyeblikk for å se hva den gjør. Ingen klikk nødvendig. Klikk på et bilde for å forstørre det. En farget knapp er valgt; en blek knapp er utilgjengelig i gjeldende modus.
 

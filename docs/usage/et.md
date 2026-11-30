@@ -1,8 +1,18 @@
-# SmeggTuner · Kasutusjuhend
+# SmeggTuner: Kasutusjuhend
 
-SmeggTuner 1.4.9 · [Kasutusjuhend · smeggtuner.com](https://smeggtuner.com/et/docs/)
+SmeggTuner 1.4.9
 
-[Esimene kasutus](#esimene-kasutus) · [Häälestusekraan](#häälestusekraan) · [Iga tööriistariba nupp](#iga-tööriistariba-nupp) · [Seaded](#seaded) · [Signaaligeneraator](#signaaligeneraator) · [WAV salvestused](#wav-salvestused) · [Helikaardi kalibreerimine](#helikaardi-kalibreerimine) · [Klaviatuur ja väikesed aknad](#klaviatuur-ja-väikesed-aknad) · [Kui midagi ei paista](#kui-midagi-ei-paista)
+[Kasutusjuhend (smeggtuner.com)](https://smeggtuner.com/et/docs/)
+
+1. [Esimene kasutus](#esimene-kasutus)
+2. [Häälestusekraan](#häälestusekraan)
+3. [Iga tööriistariba nupp](#iga-tööriistariba-nupp)
+4. [Seaded](#seaded)
+5. [Signaaligeneraator](#signaaligeneraator)
+6. [WAV salvestused](#wav-salvestused)
+7. [Helikaardi kalibreerimine](#helikaardi-kalibreerimine)
+8. [Klaviatuur ja väikesed aknad](#klaviatuur-ja-väikesed-aknad)
+9. [Kui midagi ei paista](#kui-midagi-ei-paista)
 
 Hõljutage kursorit nupu kohal ja oodake hetk, et näha, mida see teeb. Kliki pole vaja. Pildi suurendamiseks klõpsake seda. Valitakse värviline nupp; kahvatu nupp pole praeguses režiimis saadaval.
 

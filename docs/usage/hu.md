@@ -1,8 +1,18 @@
-# SmeggTuner · Felhasználói útmutató
+# SmeggTuner: Felhasználói útmutató
 
-SmeggTuner 1.4.9 · [Felhasználói útmutató · smeggtuner.com](https://smeggtuner.com/hu/docs/)
+SmeggTuner 1.4.9
 
-[Első használat](#első-használat) · [A hangoló képernyő](#a-hangoló-képernyő) · [Minden eszköztár gomb](#minden-eszköztár-gomb) · [Beállítások](#beállítások) · [Jelgenerátor](#jelgenerátor) · [WAV felvételek](#wav-felvételek) · [Hangkártya kalibrálása](#hangkártya-kalibrálása) · [Billentyűzet és kis ablakok](#billentyűzet-és-kis-ablakok) · [Ha nem jelenik meg semmi](#ha-nem-jelenik-meg-semmi)
+[Felhasználói útmutató (smeggtuner.com)](https://smeggtuner.com/hu/docs/)
+
+1. [Első használat](#első-használat)
+2. [A hangoló képernyő](#a-hangoló-képernyő)
+3. [Minden eszköztár gomb](#minden-eszköztár-gomb)
+4. [Beállítások](#beállítások)
+5. [Jelgenerátor](#jelgenerátor)
+6. [WAV felvételek](#wav-felvételek)
+7. [Hangkártya kalibrálása](#hangkártya-kalibrálása)
+8. [Billentyűzet és kis ablakok](#billentyűzet-és-kis-ablakok)
+9. [Ha nem jelenik meg semmi](#ha-nem-jelenik-meg-semmi)
 
 Vigye az egérmutatót egy gomb fölé, és várjon egy pillanatot, hogy lássa, mit csinál. Nincs szükség kattintásra. Kattintson egy képre a nagyításhoz. Egy színes gomb van kiválasztva; egy halvány gomb nem érhető el az aktuális módban.
 

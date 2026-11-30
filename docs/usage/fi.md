@@ -1,8 +1,18 @@
-# SmeggTuner · Käyttöopas
+# SmeggTuner: Käyttöopas
 
-SmeggTuner 1.4.9 · [Käyttöopas · smeggtuner.com](https://smeggtuner.com/fi/docs/)
+SmeggTuner 1.4.9
 
-[Ensimmäinen käyttökerta](#ensimmäinen-käyttökerta) · [Viritysnäyttö](#viritysnäyttö) · [Jokainen työkalupalkin painike](#jokainen-työkalupalkin-painike) · [Asetukset](#asetukset) · [Signaaligeneraattori](#signaaligeneraattori) · [WAV-tallenteet](#wav-tallenteet) · [Äänikortin kalibrointi](#äänikortin-kalibrointi) · [Näppäimistö ja pienet ikkunat](#näppäimistö-ja-pienet-ikkunat) · [Jos mitään ei näy](#jos-mitään-ei-näy)
+[Käyttöopas (smeggtuner.com)](https://smeggtuner.com/fi/docs/)
+
+1. [Ensimmäinen käyttökerta](#ensimmäinen-käyttökerta)
+2. [Viritysnäyttö](#viritysnäyttö)
+3. [Jokainen työkalupalkin painike](#jokainen-työkalupalkin-painike)
+4. [Asetukset](#asetukset)
+5. [Signaaligeneraattori](#signaaligeneraattori)
+6. [WAV-tallenteet](#wav-tallenteet)
+7. [Äänikortin kalibrointi](#äänikortin-kalibrointi)
+8. [Näppäimistö ja pienet ikkunat](#näppäimistö-ja-pienet-ikkunat)
+9. [Jos mitään ei näy](#jos-mitään-ei-näy)
 
 Vie hiiri painikkeen päälle ja odota hetki nähdäksesi, mitä se tekee. Klikkausta ei tarvita. Klikkaa kuvaa suurentaaksesi sen. Värillinen painike on valittu; vaalea painike ei ole käytettävissä nykyisessä tilassa.
 

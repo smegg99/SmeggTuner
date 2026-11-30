@@ -1,8 +1,18 @@
-# SmeggTuner · Guide d’utilisation
+# SmeggTuner: Guide d’utilisation
 
-SmeggTuner 1.4.9 · [Guide d’utilisation · smeggtuner.com](https://smeggtuner.com/fr/docs/)
+SmeggTuner 1.4.9
 
-[Première utilisation](#première-utilisation) · [L'écran de réglage](#lécran-de-réglage) · [Chaque bouton de la barre d'outils](#chaque-bouton-de-la-barre-doutils) · [Paramètres](#paramètres) · [Générateur de signal](#générateur-de-signal) · [Enregistrements WAV](#enregistrements-wav) · [Étalonnage de la carte son](#étalonnage-de-la-carte-son) · [Clavier et petites fenêtres](#clavier-et-petites-fenêtres) · [Si rien n'apparaît](#si-rien-napparaît)
+[Guide d’utilisation (smeggtuner.com)](https://smeggtuner.com/fr/docs/)
+
+1. [Première utilisation](#première-utilisation)
+2. [L'écran de réglage](#lécran-de-réglage)
+3. [Chaque bouton de la barre d'outils](#chaque-bouton-de-la-barre-doutils)
+4. [Paramètres](#paramètres)
+5. [Générateur de signal](#générateur-de-signal)
+6. [Enregistrements WAV](#enregistrements-wav)
+7. [Étalonnage de la carte son](#étalonnage-de-la-carte-son)
+8. [Clavier et petites fenêtres](#clavier-et-petites-fenêtres)
+9. [Si rien n'apparaît](#si-rien-napparaît)
 
 Passez la souris sur un bouton et attendez un moment pour voir ce qu'il fait. Aucun clic nécessaire. Cliquez sur une image pour l'agrandir. Un bouton coloré est sélectionné ; un bouton pâle n'est pas disponible dans le mode actuel.
 
