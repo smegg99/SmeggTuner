@@ -8,7 +8,6 @@ export function useDocument(kind: MaybeRefOrGetter<DocumentKind>) {
   const { t, locale } = useI18n()
   const ofInterface = (): DocumentLocale => {
     if (toValue(kind) === 'license') return 'en'
-    if (toValue(kind) === 'guide') return locale.value === 'pl' ? 'pl' : 'en'
     return savedLocale(locale.value)
   }
   const language = ref<DocumentLocale>(ofInterface())

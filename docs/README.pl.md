@@ -8,6 +8,8 @@
 
 # SmeggTuner
 
+[Ilustrowany poradnik użytkownika SmeggTunera](https://smeggtuner.com/pl/docs/) · [Wszystkie 27 wersji językowych na GitHubie](usage/README.md)
+
 Tuner do strojenia akordeonów. Mierzy osobno każdy stroik nuty, do trzech naraz, razem z dudnieniem
 między nimi. Słucha mikrofonu albo czyta nagranie WAV. Działa tak jak profesjonalny Accordion Tuner
 Dirka, ale jest darmowy.
@@ -20,8 +22,6 @@ stroik, porównaj odczyt z tunerem, któremu ufasz.
 <p align="center">
   <img src="../assets/screenshots/smeggtuner-recording-analysis.png" alt="Trzy stroiki C4 zmierzone z nagrania" width="760">
 </p>
-
-[Jak używać SmeggTuner, ze zdjęciami](usage/pl.md).
 
 ## Co potrafi
 

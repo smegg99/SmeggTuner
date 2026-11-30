@@ -1,6 +1,6 @@
 # SmeggTuner: how to use it
 
-English | [Polski](pl.md) - SmeggTuner 1.4
+English | [Polski](pl.md) - SmeggTuner 1.4.9 · [User guide · smeggtuner.com](https://smeggtuner.com/docs/)
 
 [First use](#first-use) | [Screen](#the-tuning-screen) | [Buttons](#every-toolbar-button) | [Settings](#settings) | [Reference sound](#signal-generator) | [WAV files](#wav-recordings) | [Calibration](#sound-card-calibration)
 

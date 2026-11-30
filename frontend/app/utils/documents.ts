@@ -1,12 +1,14 @@
 // frontend/app/utils/documents.ts
 import { Marked, Renderer } from 'marked'
 import type { LocaleCode } from '../types/locale'
-import usageEnglish from '../../../docs/usage/en.md?raw'
-import usagePolish from '../../../docs/usage/pl.md?raw'
 import license from '../../../LICENSE?raw'
 
 export type DocumentKind = 'guide' | 'privacy' | 'license'
 export type DocumentLocale = LocaleCode
+
+const guides = import.meta.glob<string>(['../../../docs/usage/*.md', '!../../../docs/usage/README.md'], {
+  eager: true, query: '?raw', import: 'default',
+})
 
 const policies = import.meta.glob<string>('../../../docs/privacy/*.md', {
   eager: true, query: '?raw', import: 'default',
@@ -19,7 +21,11 @@ export const documentImages = Object.fromEntries(Object.entries(assets).map(([fi
 
 export function documentSource(kind: DocumentKind, locale: DocumentLocale): string {
   if (kind === 'license') return license
-  if (kind === 'guide') return locale === 'pl' ? usagePolish : usageEnglish
+  if (kind === 'guide') {
+    const guide = guides[`../../../docs/usage/${locale}.md`]
+    if (!guide) throw new Error(`Missing usage guide for ${locale}`)
+    return guide
+  }
   const policy = policies[`../../../docs/privacy/${locale}.md`]
   if (!policy) throw new Error(`Missing privacy policy for ${locale}`)
   return policy
@@ -27,7 +33,8 @@ export function documentSource(kind: DocumentKind, locale: DocumentLocale): stri
 
 export function documentURL(kind: DocumentKind, locale: DocumentLocale): string {
   if (kind === 'privacy') return `https://smeggtuner.com/${locale === 'en' ? '' : `${locale}/`}privacy`
-  return `https://github.com/smegg99/SmeggTuner/blob/main/${kind === 'license' ? 'LICENSE' : locale === 'pl' ? 'docs/usage/pl.md' : 'docs/usage/en.md'}`
+  if (kind === 'guide') return `https://smeggtuner.com/${locale === 'en' ? '' : `${locale}/`}docs/`
+  return 'https://github.com/smegg99/SmeggTuner/blob/main/LICENSE'
 }
 
 function escapeHTML(value: string): string {
@@ -35,7 +42,7 @@ function escapeHTML(value: string): string {
 }
 
 function slug(text: string): string {
-  return text.toLowerCase().replace(/[^\p{L}\p{N}\s-]/gu, '').trim().replace(/\s/g, '-')
+  return text.toLowerCase().replace(/[^\p{L}\p{M}\p{N}\s-]/gu, '').trim().replace(/\s/g, '-')
 }
 
 // Only bundled Markdown is accepted. Raw HTML stays text and every image must be a bundled asset.

@@ -8,6 +8,8 @@
 
 # SmeggTuner
 
+[Illustrated SmeggTuner user guide](https://smeggtuner.com/docs/) · [All 27 languages on GitHub](usage/README.md)
+
 An accordion tuner. It measures every reed of a note on its own, up to three at once, and the beat
 between them, from a microphone or a WAV recording. It works the way Dirk's professional Accordion
 Tuner does, and it is free.
@@ -20,8 +22,6 @@ trust before you file a reed.
 <p align="center">
   <img src="../assets/screenshots/smeggtuner-recording-analysis.png" alt="Three reeds of C4 read from a recording" width="760">
 </p>
-
-[How to use SmeggTuner, with pictures](usage/en.md).
 
 ## What it does
 
