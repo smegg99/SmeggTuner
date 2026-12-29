@@ -17,6 +17,7 @@ self.addEventListener('activate', (e) => {
 })
 
 // Pages go to the network first so a deploy shows at once; hashed assets and the engine come from the cache first.
+// Only the app itself is kept for offline use, never the answer to a missing address.
 self.addEventListener('fetch', (e) => {
   const req = e.request
   const url = new URL(req.url)
@@ -24,8 +25,10 @@ self.addEventListener('fetch', (e) => {
   if (req.mode === 'navigate') {
     e.respondWith(fetch(req)
       .then((res) => {
-        const copy = res.clone()
-        caches.open(CACHE).then(c => c.put('/', copy))
+        if (res.ok && url.pathname === '/') {
+          const copy = res.clone()
+          caches.open(CACHE).then(c => c.put('/', copy))
+        }
         return res
       })
       .catch(() => caches.match('/')))
