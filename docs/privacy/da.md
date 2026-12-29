@@ -58,4 +58,4 @@ Behandling, der er nødvendig for at levere og sikre webstedet eller besvare hen
 
 ## Ændringer
 
-Denne side opdateres, når relevante funktioner eller behandlingen af oplysninger ændres. Datoen øverst angiver den gældende version. En kopi af politikken følger med appen og kan læses offline i dialogen Om. Den aktuelle webversion findes på [smeggtuner.com/da/privacy](https://smeggtuner.com/da/privacy).
+Denne side opdateres, når relevante funktioner eller behandlingen af oplysninger ændres. Datoen øverst angiver den gældende version. En kopi af politikken følger med appen og kan læses offline i dialogen Om. Den aktuelle webversion findes på [smeggtuner.com/da/privacy](https://smeggtuner.com/da/privacy/).

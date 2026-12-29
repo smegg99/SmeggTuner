@@ -58,4 +58,4 @@ Spracúvanie potrebné na prevádzku a zabezpečenie webu či na vybavenie žiad
 
 ## Zmeny
 
-Pri zmenách príslušných funkcií alebo spôsobu zaobchádzania s údajmi sa táto stránka aktualizuje. Dátum vyššie označuje aktuálnu verziu. Kópia zásad je súčasťou aplikácie a možno si ju prečítať offline v dialógu O aplikácii. Aktuálna webová verzia je dostupná na [smeggtuner.com/sk/privacy](https://smeggtuner.com/sk/privacy).
+Pri zmenách príslušných funkcií alebo spôsobu zaobchádzania s údajmi sa táto stránka aktualizuje. Dátum vyššie označuje aktuálnu verziu. Kópia zásad je súčasťou aplikácie a možno si ju prečítať offline v dialógu O aplikácii. Aktuálna webová verzia je dostupná na [smeggtuner.com/sk/privacy](https://smeggtuner.com/sk/privacy/).

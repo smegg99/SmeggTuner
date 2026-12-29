@@ -58,4 +58,4 @@ Behandling som er nødvendig for å levere og sikre nettstedet eller besvare hen
 
 ## Endringer
 
-Denne siden oppdateres når relevante funksjoner eller behandlingen av opplysninger endres. Datoen øverst viser gjeldende versjon. En kopi av erklæringen følger med appen og kan leses uten nett i dialogen Om. Gjeldende nettversjon finnes på [smeggtuner.com/nb/privacy](https://smeggtuner.com/nb/privacy).
+Denne siden oppdateres når relevante funksjoner eller behandlingen av opplysninger endres. Datoen øverst viser gjeldende versjon. En kopi av erklæringen følger med appen og kan leses uten nett i dialogen Om. Gjeldende nettversjon finnes på [smeggtuner.com/nb/privacy](https://smeggtuner.com/nb/privacy/).

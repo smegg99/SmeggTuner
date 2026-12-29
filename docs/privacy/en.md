@@ -58,4 +58,4 @@ Processing needed to deliver and secure the website or respond to requests is ba
 
 ## Changes
 
-This page will be updated when relevant features or data practices change. The date above identifies the current version. A copy of this policy is bundled with the app and can be read offline from its About dialog. The current website version is available at [smeggtuner.com/privacy](https://smeggtuner.com/privacy).
+This page will be updated when relevant features or data practices change. The date above identifies the current version. A copy of this policy is bundled with the app and can be read offline from its About dialog. The current website version is available at [smeggtuner.com/privacy](https://smeggtuner.com/privacy/).

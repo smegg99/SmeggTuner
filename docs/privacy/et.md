@@ -58,4 +58,4 @@ Veebisaidi pakkumiseks ja kaitsmiseks või päringutele vastamiseks vajalik tö�
 
 ## Muudatused
 
-Seda lehte uuendatakse, kui muutuvad asjakohased funktsioonid või andmetöötlustavad. Ülalolev kuupäev tähistab kehtivat versiooni. Rakendusega on kaasas nende põhimõtete koopia, mida saab ühenduseta lugeda dialoogis „Teave“. Veebiversioon on saadaval aadressil [smeggtuner.com/et/privacy](https://smeggtuner.com/et/privacy).
+Seda lehte uuendatakse, kui muutuvad asjakohased funktsioonid või andmetöötlustavad. Ülalolev kuupäev tähistab kehtivat versiooni. Rakendusega on kaasas nende põhimõtete koopia, mida saab ühenduseta lugeda dialoogis „Teave“. Veebiversioon on saadaval aadressil [smeggtuner.com/et/privacy](https://smeggtuner.com/et/privacy/).

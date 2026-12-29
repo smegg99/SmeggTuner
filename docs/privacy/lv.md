@@ -58,4 +58,4 @@ Apstrāde, kas nepieciešama vietnes nodrošināšanai, aizsardzībai vai atbil�
 
 ## Izmaiņas
 
-Šo lapu atjauninās, ja mainīsies attiecīgās funkcijas vai datu apstrādes prakse. Augšā norādītais datums apzīmē pašreizējo versiju. Politikas kopija ir iekļauta lietotnē, un to bezsaistē var lasīt dialogā “Par programmu”. Aktuālā tīmekļa versija ir pieejama vietnē [smeggtuner.com/lv/privacy](https://smeggtuner.com/lv/privacy).
+Šo lapu atjauninās, ja mainīsies attiecīgās funkcijas vai datu apstrādes prakse. Augšā norādītais datums apzīmē pašreizējo versiju. Politikas kopija ir iekļauta lietotnē, un to bezsaistē var lasīt dialogā “Par programmu”. Aktuālā tīmekļa versija ir pieejama vietnē [smeggtuner.com/lv/privacy](https://smeggtuner.com/lv/privacy/).

@@ -58,4 +58,4 @@ Duomenų tvarkymas, būtinas svetainei teikti ir apsaugoti ar atsakyti į prašy
 
 ## Pakeitimai
 
-Šis puslapis bus atnaujinamas pasikeitus susijusioms funkcijoms ar duomenų tvarkymo praktikai. Viršuje nurodyta data žymi galiojančią versiją. Šios politikos kopija pateikiama su programa ir ją be interneto ryšio galima perskaityti lange „Apie programą“. Dabartinė svetainės versija pateikta adresu [smeggtuner.com/lt/privacy](https://smeggtuner.com/lt/privacy).
+Šis puslapis bus atnaujinamas pasikeitus susijusioms funkcijoms ar duomenų tvarkymo praktikai. Viršuje nurodyta data žymi galiojančią versiją. Šios politikos kopija pateikiama su programa ir ją be interneto ryšio galima perskaityti lange „Apie programą“. Dabartinė svetainės versija pateikta adresu [smeggtuner.com/lt/privacy](https://smeggtuner.com/lt/privacy/).

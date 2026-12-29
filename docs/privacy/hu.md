@@ -58,4 +58,4 @@ A webhely működtetéséhez és védelméhez, valamint a kérések megválaszol
 
 ## Változások
 
-Ez az oldal az érintett funkciók vagy adatkezelési gyakorlatok változásakor frissül. A fenti dátum jelöli az aktuális változatot. A tájékoztató másolata az alkalmazás része, a Névjegy ablakból internetkapcsolat nélkül is olvasható. Az aktuális webes változat a [smeggtuner.com/hu/privacy](https://smeggtuner.com/hu/privacy) oldalon érhető el.
+Ez az oldal az érintett funkciók vagy adatkezelési gyakorlatok változásakor frissül. A fenti dátum jelöli az aktuális változatot. A tájékoztató másolata az alkalmazás része, a Névjegy ablakból internetkapcsolat nélkül is olvasható. Az aktuális webes változat a [smeggtuner.com/hu/privacy](https://smeggtuner.com/hu/privacy/) oldalon érhető el.

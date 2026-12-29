@@ -58,4 +58,4 @@ Sivuston tarjoamiseen ja suojaamiseen tai pyyntöihin vastaamiseen tarvittava k�
 
 ## Muutokset
 
-Tätä sivua päivitetään, kun asiaan liittyvät ominaisuudet tai tietojen käsittelykäytännöt muuttuvat. Yllä oleva päivämäärä kertoo nykyisen version. Sovelluksen mukana toimitettu kopio on luettavissa ilman verkkoyhteyttä Tietoja-ikkunassa. Nykyinen verkkoversio on osoitteessa [smeggtuner.com/fi/privacy](https://smeggtuner.com/fi/privacy).
+Tätä sivua päivitetään, kun asiaan liittyvät ominaisuudet tai tietojen käsittelykäytännöt muuttuvat. Yllä oleva päivämäärä kertoo nykyisen version. Sovelluksen mukana toimitettu kopio on luettavissa ilman verkkoyhteyttä Tietoja-ikkunassa. Nykyinen verkkoversio on osoitteessa [smeggtuner.com/fi/privacy](https://smeggtuner.com/fi/privacy/).

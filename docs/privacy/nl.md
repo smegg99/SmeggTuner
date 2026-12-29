@@ -58,4 +58,4 @@ Verwerking die nodig is om de website aan te bieden en te beveiligen of verzoeke
 
 ## Wijzigingen
 
-Deze pagina wordt bijgewerkt als relevante functies of de omgang met gegevens veranderen. De datum bovenaan geeft de huidige versie aan. Een kopie van dit beleid is bij de app inbegrepen en kan offline worden gelezen via het venster Over. De actuele webversie staat op [smeggtuner.com/nl/privacy](https://smeggtuner.com/nl/privacy).
+Deze pagina wordt bijgewerkt als relevante functies of de omgang met gegevens veranderen. De datum bovenaan geeft de huidige versie aan. Een kopie van dit beleid is bij de app inbegrepen en kan offline worden gelezen via het venster Over. De actuele webversie staat op [smeggtuner.com/nl/privacy](https://smeggtuner.com/nl/privacy/).

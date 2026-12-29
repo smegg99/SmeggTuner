@@ -193,7 +193,7 @@ try {
   record('resume leaves capture stopped')
   await evaluate(`document.querySelector('button[title="About"]').click()`)
   await until(() => evaluate('Boolean(document.querySelector(".about"))'), 'About did not render')
-  const privacyURL = 'https://smeggtuner.com/privacy'
+  const privacyURL = 'https://smeggtuner.com/privacy/'
   screenshot('about')
   await evaluate(`document.querySelector('.about [data-document="privacy"]').click()`)
   await until(() => evaluate(`(() => {

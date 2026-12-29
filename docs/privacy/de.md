@@ -58,4 +58,4 @@ Die für Bereitstellung und Schutz der Website sowie die Beantwortung von Anfrag
 
 ## Änderungen
 
-Diese Seite wird aktualisiert, wenn sich relevante Funktionen oder der Umgang mit Daten ändern. Das Datum oben kennzeichnet die aktuelle Fassung. Eine mit der App ausgelieferte Kopie lässt sich im Info-Dialog offline lesen. Die aktuelle Webfassung finden Sie unter [smeggtuner.com/de/privacy](https://smeggtuner.com/de/privacy).
+Diese Seite wird aktualisiert, wenn sich relevante Funktionen oder der Umgang mit Daten ändern. Das Datum oben kennzeichnet die aktuelle Fassung. Eine mit der App ausgelieferte Kopie lässt sich im Info-Dialog offline lesen. Die aktuelle Webfassung finden Sie unter [smeggtuner.com/de/privacy](https://smeggtuner.com/de/privacy/).

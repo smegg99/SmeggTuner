@@ -58,4 +58,4 @@ Le traitement nécessaire pour fournir et sécuriser le site ou répondre aux de
 
 ## Modifications
 
-Cette page sera mise à jour si les fonctionnalités concernées ou les pratiques en matière de données changent. La date en haut de la page indique la version actuelle. Une copie de cette politique est fournie avec l'application et peut être lue hors ligne depuis la fenêtre « À propos ». La version actuelle du site est disponible sur [smeggtuner.com/fr/privacy](https://smeggtuner.com/fr/privacy).
+Cette page sera mise à jour si les fonctionnalités concernées ou les pratiques en matière de données changent. La date en haut de la page indique la version actuelle. Une copie de cette politique est fournie avec l'application et peut être lue hors ligne depuis la fenêtre « À propos ». La version actuelle du site est disponible sur [smeggtuner.com/fr/privacy](https://smeggtuner.com/fr/privacy/).

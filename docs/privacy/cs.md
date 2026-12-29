@@ -58,4 +58,4 @@ Zpracování potřebné k provozu a zabezpečení webu či k vyřízení žádos
 
 ## Změny
 
-Při změnách příslušných funkcí nebo způsobu nakládání s údaji bude tato stránka aktualizována. Datum výše označuje aktuální verzi. Kopie zásad je součástí aplikace a lze ji číst offline v dialogu O aplikaci. Aktuální webová verze je k dispozici na [smeggtuner.com/cs/privacy](https://smeggtuner.com/cs/privacy).
+Při změnách příslušných funkcí nebo způsobu nakládání s údaji bude tato stránka aktualizována. Datum výše označuje aktuální verzi. Kopie zásad je součástí aplikace a lze ji číst offline v dialogu O aplikaci. Aktuální webová verze je k dispozici na [smeggtuner.com/cs/privacy](https://smeggtuner.com/cs/privacy/).

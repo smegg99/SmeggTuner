@@ -58,4 +58,4 @@ Il trattamento necessario a fornire e proteggere il sito o a rispondere alle ric
 
 ## Modifiche
 
-Questa pagina verrà aggiornata se cambieranno le funzioni interessate o le pratiche di trattamento dei dati. La data in alto identifica la versione attuale. Una copia dell'informativa è inclusa nell'app e si può leggere offline dalla finestra «Informazioni». La versione attualmente pubblicata sul sito è disponibile su [smeggtuner.com/it/privacy](https://smeggtuner.com/it/privacy).
+Questa pagina verrà aggiornata se cambieranno le funzioni interessate o le pratiche di trattamento dei dati. La data in alto identifica la versione attuale. Una copia dell'informativa è inclusa nell'app e si può leggere offline dalla finestra «Informazioni». La versione attualmente pubblicata sul sito è disponibile su [smeggtuner.com/it/privacy](https://smeggtuner.com/it/privacy/).

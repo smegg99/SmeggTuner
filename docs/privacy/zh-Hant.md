@@ -58,4 +58,4 @@ Android 版不會像桌面版那樣透過 GitHub 檢查更新。Google Play 根�
 
 ## 政策變更
 
-相關功能或資料處理方式發生變化時，本頁會更新。頁首日期標明目前版本。應用程式附有本政策的副本，可在「關於」對話框中離線閱讀。網站上的最新版本見 [smeggtuner.com/zh-Hant/privacy](https://smeggtuner.com/zh-Hant/privacy)。
+相關功能或資料處理方式發生變化時，本頁會更新。頁首日期標明目前版本。應用程式附有本政策的副本，可在「關於」對話框中離線閱讀。網站上的最新版本見 [smeggtuner.com/zh-Hant/privacy](https://smeggtuner.com/zh-Hant/privacy/)。

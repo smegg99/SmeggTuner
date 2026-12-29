@@ -58,4 +58,4 @@ Prelucrarea necesară pentru furnizarea și securizarea site-ului sau pentru a r
 
 ## Modificări
 
-Această pagină va fi actualizată atunci când se schimbă funcțiile relevante sau practicile privind datele. Data de mai sus indică versiunea actuală. O copie a politicii este inclusă în aplicație și poate fi citită offline din dialogul Despre. Versiunea web actuală este disponibilă la [smeggtuner.com/ro/privacy](https://smeggtuner.com/ro/privacy).
+Această pagină va fi actualizată atunci când se schimbă funcțiile relevante sau practicile privind datele. Data de mai sus indică versiunea actuală. O copie a politicii este inclusă în aplicație și poate fi citită offline din dialogul Despre. Versiunea web actuală este disponibilă la [smeggtuner.com/ro/privacy](https://smeggtuner.com/ro/privacy/).
