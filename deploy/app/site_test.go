@@ -23,7 +23,7 @@ func fixture(t *testing.T) string {
 	page := `<html><script type="module" src="/_nuxt/a.js"></script><script>` + config + `</script>` +
 		`<script type="application/json" id="__NUXT_DATA__">[]</script></html>`
 	files := map[string]string{
-		"index.html": page, "200.html": page, "404.html": "<html>missing</html>",
+		"index.html": page, "404.html": "<html>missing</html>",
 		"_nuxt/a.js": "plain", "_nuxt/a.js.br": "brotli", "_nuxt/a.js.gz": "gzip",
 		"engine/smeggtuner.wasm": "wasm", "engine/smeggtuner.wasm.br": "wasm-brotli",
 	}
@@ -105,13 +105,21 @@ func TestTheEngineIsWasmAndRevalidates(t *testing.T) {
 	}
 }
 
-func TestRoutesGetTheAppAndMissingFilesA404(t *testing.T) {
+func TestTheAppIsAtItsAddressAndAnythingElseIsA404(t *testing.T) {
 	s, _ := newSite(fixture(t))
-	if w := get(t, s, "/settings", ""); w.Code != 200 || !strings.Contains(w.Body.String(), config) {
-		t.Fatalf("route = %d %q", w.Code, w.Body.String())
+	for _, target := range []string{"/", "/?source=pwa"} {
+		if w := get(t, s, target, ""); w.Code != 200 || !strings.Contains(w.Body.String(), config) {
+			t.Fatalf("%s = %d %q", target, w.Code, w.Body.String())
+		}
 	}
-	if w := get(t, s, "/_nuxt/gone.js", ""); w.Code != 404 || w.Body.String() != "<html>missing</html>" {
-		t.Fatalf("missing file = %d %q", w.Code, w.Body.String())
+	for _, target := range []string{"/settings", "/settings/", "/settings?a=1", "/engine", "/_nuxt/gone.js", "/index.html", "/404.html"} {
+		w := get(t, s, target, "")
+		if w.Code != 404 || w.Body.String() != "<html>missing</html>" || w.Header().Get("Cache-Control") != "no-cache" {
+			t.Errorf("%s = %d %q %v", target, w.Code, w.Body.String(), w.Header())
+		}
+		if w.Header().Get("Content-Security-Policy") != s.csp {
+			t.Errorf("%s has no CSP", target)
+		}
 	}
 	if w := get(t, s, "/../../etc/passwd", ""); w.Code != 404 && w.Code != 200 || strings.Contains(w.Body.String(), "root:") {
 		t.Fatalf("traversal = %d %q", w.Code, w.Body.String())

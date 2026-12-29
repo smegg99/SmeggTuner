@@ -22,6 +22,12 @@ var inlineScript = regexp.MustCompile(`(?s)<script>(.*?)</script>`)
 // encodings are the precompressed copies scripts/web.sh writes beside each file, best first.
 var encodings = []struct{ name, ext string }{{"br", ".br"}, {"gzip", ".gz"}}
 
+// The app is one page, at /. Every other address without a file is answered with the missing page.
+const (
+	homePage    = "index.html"
+	missingPage = "404.html"
+)
+
 type site struct {
 	dir string
 	csp string
@@ -29,7 +35,7 @@ type site struct {
 
 func newSite(dir string) (*site, error) {
 	hashes := map[string]bool{}
-	for _, page := range []string{"index.html", "200.html", "404.html"} {
+	for _, page := range []string{homePage, missingPage} {
 		data, err := os.ReadFile(filepath.Join(dir, page))
 		if err != nil {
 			return nil, err
@@ -56,22 +62,20 @@ func (s *site) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 		http.Error(w, "method not allowed", http.StatusMethodNotAllowed)
 		return
 	}
-	name := path.Clean("/" + r.URL.Path)
+	name, status := path.Clean("/"+r.URL.Path), http.StatusOK
 	if name == "/" {
-		name = "/index.html"
-	}
-	status := http.StatusOK
-	file := filepath.Join(s.dir, filepath.FromSlash(name))
-	if info, err := os.Stat(file); err != nil || info.IsDir() {
-		// A path without an extension is a route of the single page; anything else is a missing file.
-		name, status = "/200.html", http.StatusOK
-		if path.Ext(r.URL.Path) != "" {
-			name, status = "/404.html", http.StatusNotFound
-		}
-		file = filepath.Join(s.dir, filepath.FromSlash(name))
+		name = "/" + homePage
+	} else if !s.hasFile(name) {
+		name, status = "/"+missingPage, http.StatusNotFound
 	}
 	s.headers(w, name)
-	s.serve(w, r, file, status)
+	s.serve(w, r, filepath.Join(s.dir, filepath.FromSlash(name)), status)
+}
+
+// hasFile reports whether name is a file to send. A page is not: it has its own address.
+func (s *site) hasFile(name string) bool {
+	info, err := os.Stat(filepath.Join(s.dir, filepath.FromSlash(name)))
+	return err == nil && !info.IsDir() && path.Ext(name) != ".html"
 }
 
 func (s *site) headers(w http.ResponseWriter, name string) {
